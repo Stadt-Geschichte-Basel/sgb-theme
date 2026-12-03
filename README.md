@@ -18,7 +18,7 @@ This Quarto theme provides the official branding and styling for projects of Sta
 To use this theme in your Quarto project, you can add it from the GitHub repository:
 
 ```bash
-quarto add Stadt-Geschichte-Basel/sgb-theme --no-prompt
+quarto add Stadt-Geschichte-Basel/sgb-theme@v1.0.0 --no-prompt
 ```
 
 This command will download the extension files to your project's `_extensions/` directory.
@@ -126,7 +126,7 @@ pnpm run build
 The test suite validates:
 
 - Basic HTML structure and navigation
-- Theme-specific features (fonts, analytics, styling)
+- Theme-specific features (fonts, styling)
 - Multi-page functionality
 - Code highlighting and table of contents generation
 
@@ -157,38 +157,9 @@ The theme includes three font weights:
 - Medium (500)
 - Semibold (600)
 
-### Analytics Configuration
+## Project status
 
-The theme does not include analytics by default. If your project needs analytics, add your preferred script in your project's `_quarto.yml`:
-
-```yaml
-format:
-  sgb-theme-html:
-    include-in-header:
-      text: |
-        <script defer data-domain="dokumentation.stadtgeschichtebasel.ch" src="https://analytics.example.com/js/script.js"></script>
-```
-
-## Support
-
-This project is maintained by [@Stadt-Geschichte-Basel](https://github.com/Stadt-Geschichte-Basel). Please understand that we can't provide individual support via email. We also believe that help is much more valuable when it's shared publicly, so more people can benefit from it.
-
-| Type                                   | Platforms                                                                             |
-| -------------------------------------- | ------------------------------------------------------------------------------------- |
-| 🚨 **Bug Reports**                     | [GitHub Issue Tracker](https://github.com/Stadt-Geschichte-Basel/sgb-theme/issues)    |
-| 📊 **Report bad data**                 | [GitHub Issue Tracker](https://github.com/Stadt-Geschichte-Basel/sgb-theme/issues)    |
-| 📚 **Docs Issue**                      | [GitHub Issue Tracker](https://github.com/Stadt-Geschichte-Basel/sgb-theme/issues)    |
-| 🎁 **Feature Requests**                | [GitHub Issue Tracker](https://github.com/Stadt-Geschichte-Basel/sgb-theme/issues)    |
-| 🛡 **Report a security vulnerability** | See [SECURITY.md](SECURITY.md)                                                        |
-| 💬 **General Questions**               | [GitHub Discussions](https://github.com/Stadt-Geschichte-Basel/sgb-theme/discussions) |
-
-## Roadmap
-
-No changes are currently planned.
-
-## Contributing
-
-All contributions to this repository are welcome! If you find errors or problems with the data, or if you want to add new data or features, please open an issue or pull request. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
+This repository is in archival preparation. Stadt.Geschichte.Basel ends on 31 December 2026. The maintainers plan no new features and give no support. Questions go to info@stadtgeschichtebasel.ch. The contact stays available until about 2031 but gives no technical support. See [SECURITY.md](SECURITY.md) for security reports.
 
 ## Versioning
 

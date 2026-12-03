@@ -40,7 +40,6 @@ The test suite validates:
 
 3. **Theme Features** (when extension is properly applied)
    - Custom font (Euclid Circular B)
-   - Analytics integration (Plausible)
    - External links opening in new windows
    - Custom styling
 

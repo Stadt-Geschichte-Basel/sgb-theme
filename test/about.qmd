@@ -14,7 +14,6 @@ The SGB theme should provide:
 - **Custom font**: Euclid Circular B
 - **Code features**: Copy buttons and overflow wrapping
 - **External links**: Open in new window
-- **Analytics**: Plausible tracking
 - **Responsive design**
 
 ## Testing Checklist
@@ -27,4 +26,3 @@ When testing with Playwright, we should verify:
 4. ✅ Code copy buttons appear
 5. ✅ External links have correct attributes
 6. ✅ Table of contents appears
-7. ✅ Analytics script is loaded

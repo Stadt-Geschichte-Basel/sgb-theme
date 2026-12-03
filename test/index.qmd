@@ -32,6 +32,3 @@ This is a [test link](https://stadtgeschichtebasel.ch) that should open in a new
 
 ### Table of Contents
 The table of contents should be visible on the right side.
-
-## Analytics
-The theme should include Plausible analytics script for stadtgeschichtebasel.ch domain.
