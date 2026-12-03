@@ -62,7 +62,7 @@ A GitHub Actions workflow deploys the test site to GitHub Pages from `main`. Nev
 
 ## 7. Toolbelt (macOS)
 
-Use current stable macOS on Apple Silicon. Use Homebrew for all system tools. A formula puts its binary in `/opt/homebrew/bin`. A cask puts its binary in `/usr/local/bin`. Add both directories to `PATH`. Commit the `Brewfile` and the `Brewfile.lock.json`.
+Use current stable macOS on Apple Silicon. Use Homebrew for all system tools. A formula puts its binary in `/opt/homebrew/bin`. A cask puts its binary in `/usr/local/bin`. Add both directories to `PATH`. Commit the `Brewfile`. Homebrew Bundle has no lockfile.
 
 ### Brewfile
 

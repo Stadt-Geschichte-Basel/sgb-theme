@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Remove the `date-released` field from `CITATION.cff` until `v1.0.0` ships.
+- Remove the Brewfile lockfile requirement from `AGENTS.md`.
 - Align the license identifier to `AGPL-3.0-or-later` in `package.json` and `AGENTS.md`.
 - Prepare the repository for archival: README, `CITATION.cff`, and `AGENTS.md`.
 - Remove personal email addresses from `CITATION.cff`.
