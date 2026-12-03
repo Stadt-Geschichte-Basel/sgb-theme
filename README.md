@@ -18,7 +18,7 @@ This Quarto theme provides the official branding and styling for projects of Sta
 To use this theme in your Quarto project, you can add it from the GitHub repository:
 
 ```bash
-quarto add Stadt-Geschichte-Basel/sgb-theme@v1.0.0 --no-prompt
+quarto add Stadt-Geschichte-Basel/sgb-theme --no-prompt
 ```
 
 This command will download the extension files to your project's `_extensions/` directory.

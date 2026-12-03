@@ -3,7 +3,7 @@
 	"description": "Quarto Theme for Stadt.Geschichte.Basel.",
 	"author": "Stadt.Geschichte.Basel <info@stadtgeschichtebasel.ch>",
 	"url": "https://github.com/Stadt-Geschichte-Basel/sgb-theme/issues",
-	"license": "AGPL-3.0",
+	"license": "AGPL-3.0-or-later",
 	"scripts": {
 		"check": "prettier --ignore-path .gitignore  --check . '!{CODE_OF_CONDUCT.md,LICENSE-AGPL.md,LICENSE-CCBY.md,_layouts/default.html,package-lock.json,pnpm-lock.yaml,yarn.lock}'",
 		"commit": "cz",

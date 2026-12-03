@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Align the license identifier to `AGPL-3.0-or-later` in `package.json` and `AGENTS.md`.
 - Prepare the repository for archival: README, `CITATION.cff`, and `AGENTS.md`.
 - Remove personal email addresses from `CITATION.cff`.
 - Remove analytics references from README and test pages.

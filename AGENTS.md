@@ -21,7 +21,7 @@ The extension lives in `_extensions/sgb-theme/`. Quarto and Node are the only en
 - [SemVer 2.0.0](https://semver.org/) for versions.
 - [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages.
 - [Contributor Covenant 3.0](https://www.contributor-covenant.org/version/3/0/code_of_conduct/) as `CODE_OF_CONDUCT.md`.
-- [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.en.html) as `LICENSE`. SPDX identifier `AGPL-3.0-only`.
+- [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.en.html) as `LICENSE-AGPL.md`. SPDX identifier `AGPL-3.0-or-later`.
 
 ## 3. Code
 
