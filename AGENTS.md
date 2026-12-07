@@ -2,7 +2,7 @@
 
 This repository holds `sgb-theme`, a Quarto HTML extension for Stadt.Geschichte.Basel sites. It follows the Quarto specification. This file keeps the parts that apply here.
 
-The project ends on 31 December 2026. The repository is in archival preparation. See the tracking issue. Make no feature changes.
+The project ends on 31 December 2026. See the tracking issue. Make no feature changes.
 
 ## 1. Tooling
 
