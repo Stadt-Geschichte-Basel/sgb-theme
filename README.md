@@ -9,7 +9,8 @@ This Quarto theme provides the official branding and styling for projects of Sta
 [![Data license](https://img.shields.io/badge/Data%2FContent_License-CC%20BY%204.0-lightgrey.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-theme/blob/main/LICENSE-CCBY.md)
 [![Live Usecase](https://img.shields.io/badge/Live_Usecase-Stadt.Geschichte.Basel-3a1e3e)](https://dokumentation.stadtgeschichtebasel.ch)
 
-<!-- [![DOI](https://zenodo.org/badge/1066687287.svg)](https://zenodo.org/badge/latestdoi/ZENODO_RECORD) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24786116.svg)](https://doi.org/10.5281/zenodo.24786116)
+[![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/sgb-theme/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-theme)
 
 ## Usage
 
@@ -18,7 +19,7 @@ This Quarto theme provides the official branding and styling for projects of Sta
 To use this theme in your Quarto project, you can add it from the GitHub repository:
 
 ```bash
-quarto add Stadt-Geschichte-Basel/sgb-theme --no-prompt
+quarto add Stadt-Geschichte-Basel/sgb-theme@v1.0.0 --no-prompt
 ```
 
 This command will download the extension files to your project's `_extensions/` directory.
@@ -159,7 +160,7 @@ The theme includes three font weights:
 
 ## Project status
 
-This repository is in archival preparation. Stadt.Geschichte.Basel ends on 31 December 2026. The maintainers plan no new features and give no support. Questions go to info@stadtgeschichtebasel.ch. The contact stays available until about 2031 but gives no technical support. See [SECURITY.md](SECURITY.md) for security reports.
+Stadt.Geschichte.Basel ends on 31 December 2026. The maintainers plan no new features and give no support. Questions go to info@stadtgeschichtebasel.ch. The contact stays available until about 2031 but gives no technical support. See [SECURITY.md](SECURITY.md) for security reports.
 
 ## Versioning
 
