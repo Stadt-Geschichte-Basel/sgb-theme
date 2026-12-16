@@ -16,7 +16,7 @@ This Quarto theme provides the official branding and styling for projects of Sta
 
 This theme gives Quarto sites the Stadt.Geschichte.Basel branding and style.
 
-- **Status:** The project closes on 31 December 2026. This repository is a read-only archive.
+- **Status:** The project closed on 31 December 2026. This repository is a read-only archive.
 - **Final release:** [v1.0.0](https://github.com/Stadt-Geschichte-Basel/sgb-theme/releases/tag/v1.0.0). Concept DOI: [10.5281/zenodo.24786116](https://doi.org/10.5281/zenodo.24786116). Documentation commits on `main` after the release do not change the release.
 - **Get:** Download the release from GitHub or Zenodo. Forks are allowed under the licences below. The command `quarto add Stadt-Geschichte-Basel/sgb-theme@v1.0.0` installs the tagged release only.
 - **Cite:** Use [CITATION.cff](CITATION.cff).
