@@ -1,27 +1,9 @@
 # Security Policy
 
-<!--
-## Supported Versions
+This repository is archived. There are no further security updates planned.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Assess the software and its dependencies before you reuse it.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
--->
+Do not post sensitive reports in public.
 
-## Reporting a Vulnerability
-
-<!--
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
--->
-
-To report a security issue, please email info@stadtgeschichtebasel.ch with a description of the issue, the steps you took to create the issue, affected versions, and, if known, mitigations for the issue. This project follows a 90 day disclosure timeline.
+You may email info@stadtgeschichtebasel.ch. A response or fix is not guaranteed.
