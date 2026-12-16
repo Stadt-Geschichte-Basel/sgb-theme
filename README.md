@@ -5,12 +5,25 @@ This Quarto theme provides the official branding and styling for projects of Sta
 [![GitHub issues](https://img.shields.io/github/issues/Stadt-Geschichte-Basel/sgb-theme.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-theme/issues)
 [![GitHub forks](https://img.shields.io/github/forks/Stadt-Geschichte-Basel/sgb-theme.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-theme/network)
 [![GitHub stars](https://img.shields.io/github/stars/Stadt-Geschichte-Basel/sgb-theme.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-theme/stargazers)
-[![Code license](https://img.shields.io/badge/Code_License-AGPL--3.0-orange.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-theme/blob/main/LICENSE-AGPL.md)
+[![Code license](https://img.shields.io/badge/Code_License-AGPL--3.0--or--later-orange.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-theme/blob/main/LICENSE-AGPL.md)
 [![Data license](https://img.shields.io/badge/Data%2FContent_License-CC%20BY%204.0-lightgrey.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-theme/blob/main/LICENSE-CCBY.md)
 [![Live Usecase](https://img.shields.io/badge/Live_Usecase-Stadt.Geschichte.Basel-3a1e3e)](https://dokumentation.stadtgeschichtebasel.ch)
 
 [![DOI](https://zenodo.org/badge/1066687287.svg)](https://doi.org/10.5281/zenodo.24786116)
 [![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/sgb-theme/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-theme)
+
+## Archive and reuse
+
+This theme gives Quarto sites the Stadt.Geschichte.Basel branding and style.
+
+- **Status:** The project closes on 31 December 2026. This repository is a read-only archive.
+- **Final release:** [v1.0.0](https://github.com/Stadt-Geschichte-Basel/sgb-theme/releases/tag/v1.0.0). Concept DOI: [10.5281/zenodo.24786116](https://doi.org/10.5281/zenodo.24786116). Documentation commits on `main` after the release do not change the release.
+- **Get:** Download the release from GitHub or Zenodo. Forks are allowed under the licences below. The command `quarto add Stadt-Geschichte-Basel/sgb-theme@v1.0.0` installs the tagged release only.
+- **Cite:** Use [CITATION.cff](CITATION.cff).
+- **Install and use:** See [Usage](#usage).
+- **Dependencies and limits:** Quarto and the licensed Euclid Circular B fonts are external. See [Licensing](#licensing). The theme is for Stadt.Geschichte.Basel sites.
+- **Accessibility:** Contrast, focus, and responsive behaviour of the rendered theme are not audited as a whole. The tests in `tests/` are not a WCAG audit. Output accessibility depends on content. See the [documentation platform statement](https://dokumentation.stadtgeschichtebasel.ch/products/interna/barrierefreiheit/) and the [shared statement](https://github.com/Stadt-Geschichte-Basel/.github/blob/main/ACCESSIBILITY.md).
+- **Support:** There is no maintenance or support after closure. You can write to info@stadtgeschichtebasel.ch. The address works until about end of 2031. A response is not guaranteed. See [SECURITY.md](SECURITY.md).
 
 ## Usage
 
@@ -158,10 +171,6 @@ The theme includes three font weights:
 - Medium (500)
 - Semibold (600)
 
-## Project status
-
-Stadt.Geschichte.Basel ends on 31 December 2026. The maintainers plan no new features and give no support. Questions go to info@stadtgeschichtebasel.ch. The contact stays available until about 2031 but gives no technical support. See [SECURITY.md](SECURITY.md) for security reports.
-
 ## Versioning
 
 We use [SemVer](http://semver.org/) for versioning. The available versions are listed in the [tags on this repository](https://github.com/Stadt-Geschichte-Basel/sgb-theme/tags).
@@ -177,11 +186,11 @@ See also the list of [contributors](https://github.com/Stadt-Geschichte-Basel/sg
 
 ### Fonts
 
-The theme uses the "Euclid Circular B" font family. A proper license must be acquired for its use. For more information, please see [Swiss Typefaces](https://www.swisstypefaces.com/fonts/euclid/).
+The theme uses the "Euclid Circular B" font family. Neither AGPL nor CC BY covers the fonts. The project holds a licence for its own use. Third parties need their own licence. For more information, please see [Swiss Typefaces](https://www.swisstypefaces.com/fonts/euclid/).
 
 ### Code
 
-The code in this repository is released under the GNU Affero General Public License v3.0 - see the [LICENSE-AGPL](LICENSE-AGPL.md) file for details. By using this code, you agree to make any modifications available under the same license.
+The code in this repository is released under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later) - see the [LICENSE-AGPL](LICENSE-AGPL.md) file for details. By using this code, you agree to make any modifications available under the same license.
 
 ### Data and Content
 
